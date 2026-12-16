@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Une semaine en MMI · Ligne MMI</title>
+  <meta name="description" content="À quoi ressemble une semaine de cours en 1re année de BUT MMI&nbsp;: emploi du temps type, matières et projets.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-badge" aria-hidden="true">M</span>
+        Ligne MMI
+      </a>
+
+      <!-- Menu mobile en CSS pur : la case à cocher ouvre et ferme le plan de la ligne -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="menu-button">Plan de la ligne</label>
+
+      <nav class="line-nav" aria-label="Plan de la ligne">
+        <ol class="line-stations">
+          <li class="station"><a href="index.html">Accueil</a></li>
+          <li class="station"><a href="formation.html">La formation</a></li>
+          <li class="station"><a href="semaine.html" aria-current="page">Une semaine</a></li>
+          <li class="station"><a href="apres-mmi.html">Après MMI</a></li>
+          <li class="station"><a href="a-propos.html">À propos</a></li>
+          <li class="station"><a href="contact.html">Contact</a></li>
+        </ol>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu" class="main-content">
+
+    <div class="station-sign">
+      <span class="station-number">03</span>
+      <h1 class="station-name">Une semaine en MMI</h1>
+    </div>
+
+    <div class="section">
+      <p class="lead">
+        Voici à quoi peut ressembler une semaine en 1re année. C'est un exemple&nbsp;:
+        l'emploi du temps change d'une semaine à l'autre.
+      </p>
+      <p>
+        <strong>CM</strong>&nbsp;: cours magistral, toute la promo en amphi.
+        <strong>TD</strong>&nbsp;: travaux dirigés, en classe.
+        <strong>TP</strong>&nbsp;: travaux pratiques, en petit groupe, sur ordinateur.
+      </p>
+    </div>
+
+    <!-- Tableau : la fiche horaire de la semaine -->
+    <section class="section">
+      <h2 class="section-title">La fiche horaire</h2>
+      <div class="table-wrapper" tabindex="0" role="region" aria-label="Emploi du temps, défilable horizontalement">
+        <table class="timetable">
+          <caption class="visually-hidden">Fiche horaire&nbsp;: exemple de semaine en 1re année</caption>
+          <thead>
+            <tr>
+              <th scope="col">Horaire</th>
+              <th scope="col">Lundi</th>
+              <th scope="col">Mardi</th>
+              <th scope="col">Mercredi</th>
+              <th scope="col">Jeudi</th>
+              <th scope="col">Vendredi</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">08:30</th>
+              <td>Intégration web <span class="tag">TP</span></td>
+              <td>Culture artistique <span class="tag">CM</span></td>
+              <td>Développement web <span class="tag">TP</span></td>
+              <td>Anglais <span class="tag">TD</span></td>
+              <td class="cell-project">SAÉ&nbsp;: projet en groupe</td>
+            </tr>
+            <tr>
+              <th scope="row">10:30</th>
+              <td>Production graphique <span class="tag">TP</span></td>
+              <td>Expression et communication <span class="tag">TD</span></td>
+              <td>Production audiovisuelle <span class="tag">TP</span></td>
+              <td>Gestion de projet <span class="tag">TD</span></td>
+              <td class="cell-project">SAÉ&nbsp;: projet en groupe</td>
+            </tr>
+            <tr>
+              <th scope="row">14:00</th>
+              <td>Écriture multimédia <span class="tag">TD</span></td>
+              <td>Intégration web <span class="tag">TP</span></td>
+              <td class="cell-free">Libre</td>
+              <td>Production graphique <span class="tag">TP</span></td>
+              <td>Projet personnel et professionnel <span class="tag">TD</span></td>
+            </tr>
+            <tr>
+              <th scope="row">16:00</th>
+              <td>Stratégie de communication <span class="tag">CM</span></td>
+              <td>Anglais <span class="tag">TD</span></td>
+              <td class="cell-free">Libre</td>
+              <td>Production audiovisuelle <span class="tag">TP</span></td>
+              <td class="cell-free">Libre</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Les créneaux durent environ deux heures. Exemple construit pour ce site, à titre indicatif.</p>
+    </section>
+
+    <section class="section split">
+      <div class="split-text">
+        <!-- Liste à puces : les matières -->
+        <h2 class="section-title">Ce que tu vas étudier</h2>
+        <ul class="topic-list">
+          <li>Intégration web&nbsp;: HTML et CSS, comme ce site</li>
+          <li>Développement web</li>
+          <li>Production graphique</li>
+          <li>Production audiovisuelle</li>
+          <li>Culture artistique</li>
+          <li>Écriture multimédia et narration</li>
+          <li>Expression et communication</li>
+          <li>Stratégie de communication</li>
+          <li>Gestion de projet</li>
+          <li>Anglais</li>
+        </ul>
+      </div>
+      <figure class="photo">
+        <img src="images/salle-informatique.jpg" width="1600" height="900"
+             alt="Deux personnes travaillent côte à côte devant des écrans plats, dans une salle informatique d'école d'art et de design.">
+        <figcaption>Illustration&nbsp;: un atelier en salle informatique (2026). Photo&nbsp;: Slippery slope302, CC BY 4.0.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section platform">
+      <h2 class="section-title">Ce qu'on aurait aimé savoir</h2>
+      <p>
+        Les SAÉ, ce sont des projets à rendre, souvent en groupe. Elles demandent
+        du travail en dehors des cours, surtout avant les rendus. Organise-toi
+        tôt et tout passe beaucoup mieux.
+      </p>
+    </section>
+
+    <p class="next-station">
+      <span class="next-station-label">Prochaine station</span>
+      <a href="apres-mmi.html">Après MMI</a>
+    </p>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-title">Terminus&nbsp;: Ligne MMI</p>
+      <p>
+        Site étudiant réalisé par Oann Betcour, Alix Lapôtre et Malika Dufourg, en 2e année de BUT MMI
+        à l'IUT de Tarbes (2026-2027). Ce n'est pas le site officiel de l'IUT&nbsp;: pour les
+        informations officielles, consulte <a href="https://www.iut-tarbes.fr">iut-tarbes.fr</a>
+        et <a href="https://www.parcoursup.gouv.fr">parcoursup.gouv.fr</a>.
+      </p>
+      <ul class="footer-links">
+        <li><a href="documents/fiche-ligne-mmi.pdf" download>Télécharger la fiche (PDF)</a></li>
+        <li><a href="a-propos.html#sources">Sources des photos et de la vidéo</a></li>
+        <li><a href="contact.html">Poser une question</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

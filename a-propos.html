@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>À propos · Ligne MMI</title>
+  <meta name="description" content="Qui a fait ce site, pourquoi, et d'où viennent les photos et la vidéo.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-badge" aria-hidden="true">M</span>
+        Ligne MMI
+      </a>
+
+      <!-- Menu mobile en CSS pur : la case à cocher ouvre et ferme le plan de la ligne -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="menu-button">Plan de la ligne</label>
+
+      <nav class="line-nav" aria-label="Plan de la ligne">
+        <ol class="line-stations">
+          <li class="station"><a href="index.html">Accueil</a></li>
+          <li class="station"><a href="formation.html">La formation</a></li>
+          <li class="station"><a href="semaine.html">Une semaine</a></li>
+          <li class="station"><a href="apres-mmi.html">Après MMI</a></li>
+          <li class="station"><a href="a-propos.html" aria-current="page">À propos</a></li>
+          <li class="station"><a href="contact.html">Contact</a></li>
+        </ol>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu" class="main-content">
+
+    <div class="station-sign station-sign-branch">
+      <span class="station-number">05</span>
+      <h1 class="station-name">À propos</h1>
+    </div>
+
+    <section class="section split">
+      <div class="split-text">
+        <h2 class="section-title">Qui on est</h2>
+        <p>
+          On s'appelle <strong>Oann Betcour</strong>, <strong>Alix Lapôtre</strong> et <strong>Malika Dufourg</strong>.
+          On est en 2e année de BUT MMI à l'IUT de Tarbes.
+        </p>
+        <p>
+          Ligne MMI est notre projet de groupe en HTML5 et CSS3&nbsp;: un site codé
+          à la main, sans framework, qui s'adapte à l'ordinateur et au téléphone.
+        </p>
+        <h2 class="section-title">Pourquoi ce site</h2>
+        <p>
+          Quand on était au lycée, on aurait aimé lire un avis d'étudiant avant
+          de remplir Parcoursup. Alors on l'a écrit. Ce site n'est pas le site
+          officiel de l'IUT&nbsp;: pour les informations officielles, va sur
+          <a href="https://www.iut-tarbes.fr">iut-tarbes.fr</a>.
+        </p>
+      </div>
+      <figure class="photo">
+        <img src="images/bibliotheque-iut-tarbes.jpg" width="1600" height="1200"
+             alt="La bibliothèque universitaire de l'IUT de Tarbes&nbsp;: des rayonnages en arc de cercle sous un plafond rond éclairé par des suspensions.">
+        <figcaption>La bibliothèque de l'IUT de Tarbes. Photo&nbsp;: France64160, CC0.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section" id="code-source">
+      <h2 class="section-title">Le code du site</h2>
+      <p>
+        Le site est écrit en HTML5 et CSS3, sans JavaScript ni framework&nbsp;: 7 pages HTML
+        et une seule feuille de style, <code>css/style.css</code>. Tous les fichiers
+        sont consultables en ligne, dans le dépôt GitHub du projet.
+      </p>
+      <p>
+        <a class="button button-secondary" href="https://github.com/Oann971/ligne-mmi-site">Voir le code sur GitHub</a>
+      </p>
+    </section>
+
+    <section class="section" id="sources">
+      <h2 class="section-title">Sources des photos et de la vidéo</h2>
+      <p>Tous les médias viennent de Wikimedia Commons et sont sous licence libre.</p>
+      <ul class="source-list">
+        <li>
+          <a href="https://commons.wikimedia.org/wiki/File:IUT_Tarbes_ext%C3%A9rieur.jpg">IUT Tarbes extérieur</a>,
+          par Naetoru, licence CC BY-SA 4.0.
+        </li>
+        <li>
+          <a href="https://commons.wikimedia.org/wiki/File:BU_IUT_Tarbes_vue1.JPG">BU IUT Tarbes vue 1</a>,
+          par France64160, licence CC0.
+        </li>
+        <li>
+          <a href="https://commons.wikimedia.org/wiki/File:Hand_drawing_on_a_graphic_tablet.jpg">Hand drawing on a graphic tablet</a>,
+          par Piknuz, licence CC BY-SA 4.0.
+        </li>
+        <li>
+          <a href="https://commons.wikimedia.org/wiki/File:SWiP_workshop_at_Durban_University_of_Technology,_Indumiso_Campus.jpg">SWiP workshop at Durban University of Technology, Indumiso Campus</a>,
+          par Slippery slope302, licence CC BY 4.0.
+        </li>
+        <li>
+          <a href="https://commons.wikimedia.org/wiki/File:Camera_stabilizer_used_in_a_low-angle_shot.ogv">Camera stabilizer used in a low-angle shot</a>
+          (vidéo et image d'affiche), par Z22, licence CC BY-SA 4.0.
+        </li>
+        <li>
+          Polices Overpass et Overpass Mono, licence SIL Open Font License, via Google Fonts.
+        </li>
+      </ul>
+    </section>
+
+    <p class="next-station">
+      <span class="next-station-label">Prochaine station</span>
+      <a href="contact.html">Contact</a>
+    </p>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-title">Terminus&nbsp;: Ligne MMI</p>
+      <p>
+        Site étudiant réalisé par Oann Betcour, Alix Lapôtre et Malika Dufourg, en 2e année de BUT MMI
+        à l'IUT de Tarbes (2026-2027). Ce n'est pas le site officiel de l'IUT&nbsp;: pour les
+        informations officielles, consulte <a href="https://www.iut-tarbes.fr">iut-tarbes.fr</a>
+        et <a href="https://www.parcoursup.gouv.fr">parcoursup.gouv.fr</a>.
+      </p>
+      <ul class="footer-links">
+        <li><a href="documents/fiche-ligne-mmi.pdf" download>Télécharger la fiche (PDF)</a></li>
+        <li><a href="a-propos.html#sources">Sources des photos et de la vidéo</a></li>
+        <li><a href="contact.html">Poser une question</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

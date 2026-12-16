@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ligne MMI · Le BUT MMI de Tarbes raconté par ses étudiants</title>
+  <meta name="description" content="Tu hésites à choisir le BUT MMI sur Parcoursup&nbsp;? Trois étudiants de l'IUT de Tarbes te font visiter la formation, station par station.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-badge" aria-hidden="true">M</span>
+        Ligne MMI
+      </a>
+
+      <!-- Menu mobile en CSS pur : la case à cocher ouvre et ferme le plan de la ligne -->
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="menu-button">Plan de la ligne</label>
+
+      <nav class="line-nav" aria-label="Plan de la ligne">
+        <ol class="line-stations">
+          <li class="station"><a href="index.html" aria-current="page">Accueil</a></li>
+          <li class="station"><a href="formation.html">La formation</a></li>
+          <li class="station"><a href="semaine.html">Une semaine</a></li>
+          <li class="station"><a href="apres-mmi.html">Après MMI</a></li>
+          <li class="station"><a href="a-propos.html">À propos</a></li>
+          <li class="station"><a href="contact.html">Contact</a></li>
+        </ol>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu" class="main-content">
+
+    <!-- Accroche + plan de la ligne (l'animation CSS est sur cette page) -->
+    <section class="hero">
+      <h1 class="hero-title">Tu hésites sur MMI&nbsp;? Monte, on te fait visiter la ligne.</h1>
+      <p class="hero-text">
+        On est Oann, Alix et Malika, en 2e année de BUT MMI à l'IUT de Tarbes.
+        Ici, pas de brochure&nbsp;: on te raconte la formation comme on la vit,
+        du lycée jusqu'au métier.
+      </p>
+      <p class="hero-actions">
+        <a class="button" href="formation.html">Commencer le trajet</a>
+        <a class="button button-secondary" href="documents/fiche-ligne-mmi.pdf" download>Télécharger la fiche (PDF)</a>
+      </p>
+
+      <ol class="trip" aria-label="Le trajet, du lycée au métier">
+        <li class="trip-stop is-here">
+          <span class="trip-name">Lycée</span>
+          <span class="trip-detail">Tu es ici</span>
+        </li>
+        <li class="trip-stop">
+          <span class="trip-name">MMI 1</span>
+          <span class="trip-detail">Les bases de tout</span>
+        </li>
+        <li class="trip-stop">
+          <span class="trip-name">MMI 2</span>
+          <span class="trip-detail">Tu choisis ton parcours</span>
+        </li>
+        <li class="trip-stop">
+          <span class="trip-name">MMI 3</span>
+          <span class="trip-detail">Stage ou alternance</span>
+        </li>
+        <li class="trip-stop is-terminus">
+          <span class="trip-name">Ton métier</span>
+          <span class="trip-detail">Ou un master</span>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Liste à puces : ce que le visiteur trouve sur chaque page -->
+    <section class="section">
+      <h2 class="section-title">Les arrêts du trajet</h2>
+      <ul class="route-list">
+        <li>
+          <a class="route-stop" href="formation.html">La formation</a>
+          <p>Trois ans, trois parcours au choix, et comment candidater sur Parcoursup.</p>
+        </li>
+        <li>
+          <a class="route-stop" href="semaine.html">Une semaine en MMI</a>
+          <p>Un emploi du temps type, les matières et les projets.</p>
+        </li>
+        <li>
+          <a class="route-stop" href="apres-mmi.html">Après MMI</a>
+          <p>Les métiers, les poursuites d'études, et la fiche à télécharger.</p>
+        </li>
+        <li>
+          <a class="route-stop" href="contact.html">Contact</a>
+          <p>Une question&nbsp;? On te répond, d'étudiant à lycéen.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section split">
+      <figure class="photo">
+        <img src="images/iut-tarbes-exterieur.jpg" width="1600" height="1200"
+             alt="Le bâtiment de l'IUT de Tarbes&nbsp;: deux étages avec des tours rondes, une pelouse et un parking devant.">
+        <figcaption>L'IUT de Tarbes. Photo&nbsp;: Naetoru, CC BY-SA 4.0.</figcaption>
+      </figure>
+      <div class="split-text">
+        <h2 class="section-title">Le point de départ&nbsp;: Tarbes</h2>
+        <p>
+          Le BUT MMI se prépare à l'IUT de Tarbes, au pied des Pyrénées.
+          Les promos sont à taille humaine&nbsp;: tu connais vite tout le monde,
+          profs compris.
+        </p>
+        <p>
+          On y apprend à créer pour le web&nbsp;: du graphisme, de la vidéo, du code
+          et de la communication. Tout ça en même temps, surtout la première année.
+        </p>
+      </div>
+    </section>
+
+    <!-- Vidéo -->
+    <section class="section split split-reverse">
+      <figure class="video">
+        <video controls preload="metadata" poster="images/tournage-affiche.jpg" width="854" height="480">
+          <source src="videos/tournage-stabilisateur.webm" type="video/webm">
+          <source src="videos/tournage-stabilisateur.mov" type="video/quicktime">
+          Ton navigateur ne lit pas cette vidéo.
+          <a href="videos/tournage-stabilisateur.webm">Télécharge-la ici</a>.
+        </video>
+        <figcaption>Un tournage au stabilisateur, en contre-plongée. Vidéo&nbsp;: Z22, CC BY-SA 4.0.</figcaption>
+      </figure>
+      <div class="split-text">
+        <h2 class="section-title">En MMI, tu filmes aussi</h2>
+        <p>
+          Cadrer, tourner, monter&nbsp;: l'audiovisuel fait partie du programme.
+          En projet, tu passes derrière la caméra, puis devant ton logiciel
+          de montage.
+        </p>
+        <p>
+          Cette vidéo est une illustration. On remplacera bientôt ce plan par
+          une vraie visite de nos locaux.
+        </p>
+      </div>
+    </section>
+
+    <p class="next-station">
+      <span class="next-station-label">Prochaine station</span>
+      <a href="formation.html">La formation</a>
+    </p>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-title">Terminus&nbsp;: Ligne MMI</p>
+      <p>
+        Site étudiant réalisé par Oann Betcour, Alix Lapôtre et Malika Dufourg, en 2e année de BUT MMI
+        à l'IUT de Tarbes (2026-2027). Ce n'est pas le site officiel de l'IUT&nbsp;: pour les
+        informations officielles, consulte <a href="https://www.iut-tarbes.fr">iut-tarbes.fr</a>
+        et <a href="https://www.parcoursup.gouv.fr">parcoursup.gouv.fr</a>.
+      </p>
+      <ul class="footer-links">
+        <li><a href="documents/fiche-ligne-mmi.pdf" download>Télécharger la fiche (PDF)</a></li>
+        <li><a href="a-propos.html#sources">Sources des photos et de la vidéo</a></li>
+        <li><a href="contact.html">Poser une question</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
